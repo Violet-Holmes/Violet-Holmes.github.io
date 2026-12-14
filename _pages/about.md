@@ -10,11 +10,13 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi! I'm Lin, a second-year undergrad studying AI at Peking University. I've always liked algorithms and puzzles with clean answers, but the questions that keep me up now are messier: what is actually going on inside neural networks, and how much we can trust what we find there. Language models are where I started; I'd like to follow the same questions into models that see as well as read.
+Hi! I'm Lin, a second-year undergrad studying AI at Peking University.
 
-Right now I'm in [Prof. Yaodong Yang](https://yangyaodong.com/)'s group, exploring interpretability and alignment and starting to get into reinforcement learning.
+Right now I'm in [Prof. Yaodong Yang](https://yangyaodong.com/)'s group, exploring mechanistic interpretability, AI alignment and safety.
 
-Outside of research I read (mostly literature, philosophy and psychology), draw, write, and once designed a fantasy game set on my own campus.
+I've started exploring video aesthetics and interpretable ways to model human preferences. I'm curious whether people's choices between two clips can help us understand how video models represent aesthetic qualities like rhythm and composition.
+
+Outside of research, I like to read (mostly literature and philosophy) and draw. I once designed a fantasy game set on my own campus. These days I'm also learning judo and badminton!
 
 <div class="interests">
   <div class="interests-title">🔍 I'm drawn to problems where...</div>
@@ -26,7 +28,7 @@ Outside of research I read (mostly literature, philosophy and psychology), draw,
   </div>
 </div>
 
-`Mechanistic Interpretability` `AI Alignment` `LLM Values` `AI Consciousness` `Metaethics`
+`Mechanistic Interpretability` `AI Alignment` `AI Safety` `Video Aesthetics`
 
 # 🔥 News
 - *2026.10*: &nbsp;🏠 This website is alive. Hello, world!
@@ -38,9 +40,9 @@ Outside of research I read (mostly literature, philosophy and psychology), draw,
 <div class="pub-card" markdown="1">
 <span class="pub-status">Under review · ACL ARR 2026</span>
 
-**One Step Away: Probing Dangerous Representations Hidden by Safety Alignment**
+[**DANGERLENS: Probing Dangerous Representations Hidden by Safety Alignment**](https://arxiv.org/abs/2610.19365)
 
-Tianzhuo Yang, Shaoheng Yan, **Lin Lu**, Jiawei Chen, Kaile Wang, Yaodong Yang
+Tianzhuo Yang, Shaoheng Yan, **Lin Lu**, Jiawei Chen, Kaile Wang, Fanyu Meng, Minglu Liu, Yaodong Yang
 
 <p class="pub-tldr"><b>TL;DR</b> Two models can look equally safe on benchmarks, yet one may still have much easier access to dangerous concepts inside. Can we measure that hidden gap directly, without further training?</p>
 </div>
@@ -59,6 +61,11 @@ Xinxiong Wu, Kaile Wang, Hantao Lou, **Lin Lu**, Yaodong Yang
 
 # 📖 Education
 - *2025.09 - now*, **Peking University**, B.S. in Artificial Intelligence, Zhi Class.
+
+**Honors & Awards**
+
+- *2026*, Zhi Class Scholarship, Peking University.
+- *2023*, First Prize, NOI Spring Test.
 
 # 🎙 Miscellaneous
 
