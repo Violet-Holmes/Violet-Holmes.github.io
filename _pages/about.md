@@ -19,12 +19,12 @@ I've started exploring video aesthetics and interpretable ways to model human pr
 Outside of research, I like to read (mostly literature and philosophy) and draw. I once designed a fantasy game set on my own campus. These days I'm also learning judo and badminton!
 
 <div class="interests">
-  <div class="interests-title">🔍 I'm drawn to problems where...</div>
+  <div class="interests-title">🔍 Questions I’ve been thinking about lately</div>
   <div class="interests-grid">
-    <div class="interest c1"><span>🔬</span>A model knows more than it shows</div>
-    <div class="interest c2"><span>🦾</span>Alignment gets harder once a model can act</div>
-    <div class="interest c3"><span>🧠</span>Self-reports meet internal evidence</div>
-    <div class="interest c4"><span>🛡️</span>The answer helps make AI systems safer</div>
+    <div class="interest c1"><span>🔬</span>How does a model encode a concept?</div>
+    <div class="interest c2"><span>🎨</span>How does AI make sense of beauty?</div>
+    <div class="interest c3"><span>🧠</span>How can models learn without forgetting?</div>
+    <div class="interest c4"><span>🎞️</span>Why do we prefer one edit over another?</div>
   </div>
 </div>
 
